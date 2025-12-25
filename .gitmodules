@@ -1,0 +1,3 @@
+[submodule "Animal-in-Motion"]
+	path = Animal-in-Motion
+	url = git@github.com:Chenyang-Joe/Animal-in-Motion.git
